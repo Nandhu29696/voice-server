@@ -1,0 +1,12 @@
+{
+  "name": "bodhika-voice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reads exam questions aloud. Only speaks text signed by the PHP app.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20.12" }
+}
